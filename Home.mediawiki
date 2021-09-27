@@ -1,0 +1,17 @@
+The picoKNX interfaces a KNX bus with the help of a [https://www.tapko.de/products/detail/sim-knx/ Tapko SIM-KNX] module
+connected to a [https://www.raspberrypi.org/products/raspberry-pi-pico/ Raspberry Pi Pico].
+
+= Hardware =
+
+The picoKNX board hosts:
+* a [https://www.tapko.de/products/detail/sim-knx/ Tapko SIM-KNX] module
+* a [https://www.raspberrypi.org/products/raspberry-pi-pico/ Raspberry Pi Pico]
+* a [https://www.wiznet.io/product-item/wiz850io/ W5500 Ethernet module]
+
+The idea bases on [https://www.hackster.io/bjnhur/how-to-add-w5500-ethernet-to-raspberry-pi-pico-python-1-c7340c a Hackster project].
+
+= Software =
+
+In order to use the [https://github.com/bjnhur/Adafruit_CircuitPython_Wiznet5k W5500 python library],
+one should first install [https://circuitpython.org/board/raspberry_pi_pico/ CircuitPython on the Raspberry Pi Pico].
+ 
